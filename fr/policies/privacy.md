@@ -13,7 +13,7 @@ sujet, ce que nous ne pouvons pas voir, et ce qui se passe quand vous partez.
 Elle est écrite pour être lue, pas survolée&#160;; elle est courte parce qu'il
 n'y a pas grand-chose à dire.
 
-**Dernière mise à jour&#160;:** 24 novembre 2026.
+**Dernière mise à jour&#160;:** 26 novembre 2026.
 
 ## Qui est responsable, et où ceci s'applique
 
@@ -611,9 +611,12 @@ envoie chaque texto pour nous et ne se sert du numéro que pour le livrer.
   notifications à chaque téléphone connecté à votre compte, que vous les y
   ayez autorisées ou non, et un téléphone n'en affiche une que si vous les
   avez autorisées. Certains envois n'affichent rien et disent seulement à
-  l'application d'aller chercher du nouveau. Un envoi porte un type et rien
-  d'autre&#160;: pas de noms, pas de légendes, pas d'identifiants de
-  publication&#160;; les mots que vous voyez sont écrits par votre téléphone.
+  l'application d'aller chercher du nouveau. Un envoi dit de quel genre
+  d'événement il s'agit, de quelle publication, quel commentaire ou quel album
+  il parle, et le pseudo de la personne qui a agi. Ces détails sont chiffrés
+  avec une clé que votre téléphone a donnée à notre serveur&#160;: notre serveur
+  peut les lire, Google et Apple non. Un envoi ne porte ni légende ni nom
+  affiché, et les mots que vous voyez sont écrits par votre téléphone.
 - **Le courriel**, pour envoyer les codes de connexion à usage unique et les
   invitations. Le prestataire voit l'adresse et le message, et rien
   d'autre à votre sujet.

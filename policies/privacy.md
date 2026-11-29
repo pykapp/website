@@ -8,7 +8,7 @@ know. This page says what we hold about you, what we cannot see, and what
 happens when you leave. It is written to be read, not skimmed; it is short
 because there is not much to say.
 
-**Last updated:** 24 November 2026.
+**Last updated:** 26 November 2026.
 
 ## Who is responsible, and where this applies
 
@@ -506,9 +506,12 @@ the number only to deliver it.
   Android and Apple's Push Notification service on iPhone. We send pushes to
   every phone signed in to your account, whether or not you have allowed
   notifications on it, and a phone shows one only if you have. Some pushes
-  show nothing and only tell the app to fetch something new. A push carries a
-  type and nothing else: no names, no captions, no post identifiers; the words
-  you see are written by your phone.
+  show nothing and only tell the app to fetch something new. A push says what
+  kind of event it is, which post, comment or album it is about, and the handle
+  of the person who did it. Those details are encrypted with a key your phone
+  gave our server, so our server can read them and Google and Apple cannot. A
+  push carries no captions and no display names, and the words you see are
+  written by your phone.
 - **Email**, to send one-time sign-in codes and invitations. The
   provider sees the address and the message, and nothing else about you.
 - **Text messages**, through Amazon Web Services, to send one-time sign-in
