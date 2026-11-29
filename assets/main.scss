@@ -70,6 +70,37 @@ $lap: 900px;
 $sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 $mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
+// The app's own face, served from the app's own files (fonts/ is a byte-for-byte
+// copy of composeResources/font, which the check script holds it to). The home
+// page, the masthead, the titles and the footer are set in it, as the app's
+// screens are. The guide's and the policies' running text stay in the reader's
+// own sans, which reads better at length.
+$face: "Victor Mono", $mono;
+
+@font-face {
+  font-family: "Victor Mono";
+  src: url("/assets/fonts/victor_mono_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Victor Mono";
+  src: url("/assets/fonts/victor_mono_medium.ttf") format("truetype");
+  font-weight: 500 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Victor Mono";
+  src: url("/assets/fonts/victor_mono_italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --ground: #{$background-color};
   --ink: #{$text-color};
@@ -80,17 +111,14 @@ $mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --teal: #{$teal};
   --surface: #F2F2F2;
   --rule: #E3E3E3;
-  --glass: #{rgba($background-color, 0.82)};
-  --phone-shadow: 0 40px 80px -30px rgba(19, 22, 50, 0.45), 0 18px 36px -18px rgba(0, 0, 0, 0.3);
-  --glow-a: #{rgba($brand-color, 0.5)};
-  --glow-b: #{rgba($teal, 0.4)};
-  --glow-c: #{rgba($brick, 0.28)};
-  // The band that asks you to get the app is the one dark block on a light page.
-  --band: #{$text-color};
-  --on-band: #{$background-color};
-  --band-quiet: #{rgba($background-color, 0.72)};
-  --band-glow-a: #{rgba($dark-blue, 0.38)};
-  --band-glow-b: #{rgba($dark-teal, 0.26)};
+  // The site's own, like the surface and the rules: the paper the prints are
+  // on, the tape that holds them, and the card the differences are written on.
+  --print: #FFFFFF;
+  --card: #FFFFFF;
+  --tape: rgba(246, 240, 214, 0.7);
+  --tape-edge: rgba(0, 0, 0, 0.06);
+  --ruled: #{rgba($brand-color, 0.1)};
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 12px 28px -12px rgba(0, 0, 0, 0.3);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -104,16 +132,12 @@ $mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     --teal: #{$dark-teal};
     --surface: #1B1B1B;
     --rule: #2B2B2B;
-    --glass: #{rgba($dark-ground, 0.82)};
-    --phone-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.8);
-    --glow-a: #{rgba($dark-blue, 0.30)};
-    --glow-b: #{rgba($dark-teal, 0.22)};
-    --glow-c: #{rgba($dark-brick, 0.14)};
-    --band: #1B1B1B;
-    --on-band: #{$dark-ink};
-    --band-quiet: #{$dark-quiet};
-    --band-glow-a: #{rgba($dark-blue, 0.22)};
-    --band-glow-b: #{rgba($dark-teal, 0.16)};
+    --print: #DEDDD9;
+    --card: #1E1E1E;
+    --tape: rgba(220, 214, 190, 0.32);
+    --tape-edge: rgba(255, 255, 255, 0.05);
+    --ruled: #{rgba($dark-blue, 0.09)};
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 14px 30px -12px rgba(0, 0, 0, 0.75);
   }
 }
 
@@ -185,6 +209,15 @@ img {
   padding: 0 24px;
 }
 
+// A link that opens another page ends in `->`, as in the app, where the face
+// draws the two characters as one arrow. The arrow is drawn, not read.
+@mixin opens {
+  &::after {
+    content: "\00a0->";
+    content: "\00a0->" / "";
+  }
+}
+
 // ---------------------------------------------------------------------------
 // The masthead
 //
@@ -195,10 +228,9 @@ img {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--glass);
-  -webkit-backdrop-filter: saturate(180%) blur(16px);
-  backdrop-filter: saturate(180%) blur(16px);
+  background: var(--ground);
   border-bottom: 1px solid var(--rule);
+  font-family: $face;
 }
 
 .masthead-row {
@@ -206,7 +238,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 68px;
+  height: 72px;
 }
 
 // It shrinks rather than overflowing below 360 wide, and `contain` keeps its shape.
@@ -247,76 +279,77 @@ img {
 .masthead-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 28px;
   font-size: 15px;
 }
 
 .masthead-link {
-  color: var(--ink);
-  font-weight: 500;
   text-decoration: none;
-
-  &:hover {
-    color: var(--blue);
-  }
+  @include opens;
 
   &[aria-current] {
-    color: var(--blue);
+    color: var(--ink);
+
+    &::after {
+      content: none;
+    }
   }
 }
 
-// The language row: each language's own name, the current one filled in.
+// The language row: each language's own name, and the GeoCities page beside
+// them. The one you are reading is in the text colour and the others are links.
 .languages {
   display: flex;
-  gap: 2px;
-  padding: 3px;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  font-size: 14px;
+  gap: 18px;
   line-height: 1;
 
-  > * {
-    padding: 7px 12px;
-    border-radius: 999px;
-  }
-
   a {
-    color: var(--quiet);
     text-decoration: none;
 
     &:hover {
-      color: var(--ink);
+      text-decoration: underline;
     }
   }
 
   [aria-current] {
-    background: var(--ink);
-    color: var(--ground);
-    font-weight: 600;
+    color: var(--ink);
   }
 }
 
-@media screen and (max-width: #{$palm}) {
-  .masthead-row {
-    height: 60px;
-  }
-
+// Below 760 the guide's link leaves the masthead, which it can because the
+// footer has it too, so the lockup keeps its size beside the three names.
+@media screen and (max-width: 760px) {
   .masthead-link {
     display: none;
   }
 }
 
-// On a phone the lockup and every language's name do not fit on one line, so
-// the row keeps only the languages you are not reading in. Somebody who reads
-// only French still finds `français` at the top of an English page.
-@media screen and (max-width: 440px) {
-  .languages [aria-current] {
-    display: none;
+// On a phone the lockup and three names do not fit on one line, so the names
+// go on a line of their own under the lockup, all three of them.
+@media screen and (max-width: 480px) {
+  .masthead {
+    position: static;
+  }
+
+  .masthead-row {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 14px;
+    padding-bottom: 12px;
+    row-gap: 12px;
+  }
+
+  .masthead-links {
+    flex-basis: 100%;
   }
 }
 
 // ---------------------------------------------------------------------------
-// The home page
+// The home page: a note, with prints of the app taped up beside it
+
+.home {
+  font-family: $face;
+}
 
 .home > section {
   max-width: $wide;
@@ -326,45 +359,44 @@ img {
 }
 
 .hero {
-  padding-top: 80px;
-  padding-bottom: 24px;
-  text-align: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 520px;
+  gap: 48px;
+  align-items: start;
+  padding-top: 64px;
+  padding-bottom: 56px;
 
   > div {
-    max-width: 860px;
-    margin: 0 auto 64px;
+    min-width: 0;
   }
 
   h1 {
-    margin: 0 0 24px;
-    font-size: clamp(36px, 5.2vw, 62px);
-    line-height: 1.04;
-    letter-spacing: -0.032em;
+    margin: 0 0 28px;
+    font-size: clamp(34px, 4.2vw, 50px);
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.16;
+    letter-spacing: -0.01em;
   }
 
   p {
-    max-width: 640px;
-    margin: 0 auto 16px;
-    font-size: 19px;
+    max-width: 56ch;
+    margin: 0 0 18px;
+    font-size: 17px;
     line-height: 1.6;
     color: var(--quiet);
   }
 
   em {
     color: var(--ink);
+    font-style: italic;
   }
 
-  p.stores {
-    justify-content: center;
-    margin: 32px auto 0;
-  }
-
-  // Where the app is offered and to whom, under the buttons it qualifies.
+  // Where the app is offered and to whom, under the links it qualifies.
   p.offered {
-    margin: 16px auto 0;
-    font-size: 15px;
+    margin: 14px 0 0;
+    font-size: 13px;
     line-height: 1.5;
-    text-wrap: balance;
   }
 }
 
@@ -374,213 +406,270 @@ img {
   white-space: nowrap;
 }
 
-// The two store links, drawn as buttons.
+// The two store links, as the app draws a link: words in the link colour that
+// end in an arrow, never a button.
 p.stores {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px 32px;
   margin: 28px 0 0;
+  font-size: 18px;
 
   a {
-    display: inline-flex;
-    align-items: center;
-    height: 50px;
-    padding: 0 24px;
-    border-radius: 14px;
-    background: var(--ink);
-    color: var(--ground);
-    font-size: 16px;
-    font-weight: 600;
     text-decoration: none;
-    transition: transform 0.15s ease, opacity 0.15s ease;
+    @include opens;
 
     &:hover {
-      transform: translateY(-1px);
-      opacity: 0.88;
+      text-decoration: underline;
     }
   }
 }
 
-// Three phone screens side by side, each 360 pixels wide, so the app's 16-point
-// body text comes out at 12.7 pixels. A narrower window wraps them to two and
-// then one a row rather than shrinking them. §12 2700.
-$screen: 360px;
-$screen-gap: 24px;
-
-.home > .hero {
-  max-width: 3 * $screen + 2 * $screen-gap + 48px;
-}
-
+// The three phone screens are prints: a white border, a shadow, a slight turn
+// each, and two strips of tape. Below $lap they stand in a row, and on a phone
+// one above the other at a width the app's text can be read at.
 .hero .screens {
   position: relative;
-  isolation: isolate;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 32px $screen-gap;
+  height: 800px;
   max-width: none;
-  margin: 0 auto;
-  padding: 0 0 72px;
-
-  &::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 8%;
-    right: 4%;
-    bottom: 4%;
-    left: 4%;
-    background:
-      radial-gradient(closest-side at 30% 38%, var(--glow-a), transparent),
-      radial-gradient(closest-side at 72% 62%, var(--glow-b), transparent),
-      radial-gradient(closest-side at 56% 16%, var(--glow-c), transparent);
-    filter: blur(36px);
-  }
+  margin: 0;
 
   img {
+    position: absolute;
     display: block;
-    flex: none;
-    width: $screen;
-    max-width: 100%;
-    padding: 6px;
-    background: #0A0A0A;
-    border-radius: 34px;
-    box-shadow: var(--phone-shadow);
+    padding: 12px;
+    background: var(--print);
+    box-shadow: var(--shadow);
+  }
+
+  img:nth-of-type(1) {
+    width: 340px;
+    left: 70px;
+    top: 0;
+    transform: rotate(-2deg);
+  }
+
+  img:nth-of-type(2) {
+    width: 240px;
+    left: 0;
+    top: 430px;
+    transform: rotate(-4deg);
+  }
+
+  img:nth-of-type(3) {
+    width: 250px;
+    left: 262px;
+    top: 410px;
+    transform: rotate(3deg);
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    width: 104px;
+    height: 30px;
+    background: var(--tape);
+    border: 1px solid var(--tape-edge);
+  }
+
+  &::before {
+    left: 188px;
+    top: -14px;
+    transform: rotate(3deg);
+  }
+
+  &::after {
+    left: 340px;
+    top: 396px;
+    transform: rotate(6deg);
   }
 }
 
-// What is different
-.features-section {
-  padding-top: 40px;
-  padding-bottom: 56px;
+// The differences, written on a ruled card taped to the page.
+.home > .features-section {
+  position: relative;
+  max-width: $wide - 48px;
+  margin: 24px auto 48px;
+  padding: 44px 48px 40px;
+  background-color: var(--card);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--ruled) 31px 32px);
+  box-shadow: var(--shadow);
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: -14px;
+    width: 104px;
+    height: 30px;
+    background: var(--tape);
+    border: 1px solid var(--tape-edge);
+  }
+
+  &::before {
+    left: 40px;
+    transform: rotate(-4deg);
+  }
+
+  &::after {
+    right: 40px;
+    transform: rotate(5deg);
+  }
 
   h2 {
-    margin: 0 0 32px;
-    font-size: clamp(30px, 3.4vw, 40px);
-    letter-spacing: -0.03em;
+    margin: 0 0 28px;
+    font-size: clamp(28px, 3vw, 36px);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
   }
 }
+
+// A tick drawn by hand beside each one, in the text colour.
+$tick: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 20'%3E%3Cpath d='M2 11 L8 17 L22 3' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
+$tick-b: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 20'%3E%3Cpath d='M3 10 L9 17 L21 2' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
 
 .features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 56px;
   margin: 0;
   padding: 0;
   list-style: none;
 
   li {
+    position: relative;
     margin: 0;
-    padding: 26px 26px 28px;
-    border-radius: 20px;
-    background: var(--surface);
+    padding-left: 40px;
     color: var(--quiet);
-    font-size: 16px;
-    line-height: 1.55;
+    font-size: 15px;
+    line-height: 1.6;
 
     &::before {
       content: "";
-      display: block;
-      width: 12px;
-      height: 12px;
-      margin-bottom: 20px;
-      border-radius: 50%;
-      background: var(--blue);
+      position: absolute;
+      left: 0;
+      top: 3px;
+      width: 24px;
+      height: 20px;
+      background: var(--ink);
+      -webkit-mask: url($tick) no-repeat center / contain;
+      mask: url($tick) no-repeat center / contain;
     }
 
-    // The mark's four quadrants, clockwise from the top left.
-    &:nth-child(4n+2)::before { background: var(--brick); }
-    &:nth-child(4n+3)::before { background: var(--olive); }
-    &:nth-child(4n+4)::before { background: var(--teal); }
+    &:nth-child(even)::before {
+      -webkit-mask-image: url($tick-b);
+      mask-image: url($tick-b);
+    }
 
     > strong:first-child {
       display: block;
-      margin-bottom: 8px;
+      margin-bottom: 4px;
       color: var(--ink);
-      font-size: 18px;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.45;
     }
 
     em {
       color: var(--ink);
+      font-style: italic;
     }
-  }
-
-  // An odd card out at the end spans the row rather than standing alone.
-  li:last-child:nth-child(3n+1) {
-    grid-column: 1 / -1;
   }
 }
 
 .more {
-  margin: 28px 0 0;
-  font-size: 17px;
+  margin: 36px 0 0;
+  font-size: 16px;
 }
 
-// The band that asks you to get the app.
+// Getting the app is a smaller note, taped at the top.
 .home > .get {
-  margin: 24px auto 88px;
-  max-width: $wide - 48px;
-  padding: 64px 48px;
-  border-radius: 28px;
-  background:
-    radial-gradient(ellipse at 0% 0%, var(--band-glow-a), transparent 55%),
-    radial-gradient(ellipse at 100% 100%, var(--band-glow-b), transparent 55%),
-    var(--band);
-  color: var(--on-band);
-  text-align: center;
+  position: relative;
+  max-width: 680px;
+  margin: 48px auto 96px;
+  padding: 44px 48px 36px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transform: rotate(-0.6deg);
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -14px;
+    left: calc(50% - 52px);
+    width: 104px;
+    height: 30px;
+    background: var(--tape);
+    border: 1px solid var(--tape-edge);
+    transform: rotate(-2deg);
+  }
 
   h2 {
-    margin: 0 0 8px;
-    font-size: clamp(30px, 3.4vw, 40px);
-    letter-spacing: -0.03em;
+    margin: 0 0 4px;
+    font-size: clamp(28px, 3vw, 36px);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
   }
 
   p {
-    max-width: 34em;
-    margin: 0 auto 12px;
-    color: var(--band-quiet);
-    font-size: 16px;
+    margin: 0 0 12px;
+    color: var(--quiet);
+    font-size: 15px;
   }
 
   em {
-    color: var(--on-band);
+    color: var(--ink);
+    font-style: italic;
   }
 
   p.stores {
-    justify-content: center;
-    margin: 28px auto;
-
-    a {
-      background: var(--on-band);
-      color: var(--band);
-    }
+    margin: 20px 0 24px;
   }
 }
 
 @media screen and (max-width: #{$lap}) {
   .hero {
-    padding-top: 56px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-top: 44px;
+  }
 
-    > div {
-      margin-bottom: 48px;
+  .hero .screens {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+    padding: 0 0 16px;
+
+    img,
+    img:nth-of-type(1),
+    img:nth-of-type(2),
+    img:nth-of-type(3) {
+      position: static;
+      width: calc((100% - 40px) / 3);
+      max-width: 260px;
+      padding: 8px;
+    }
+
+    img:nth-of-type(2) {
+      transform: rotate(2deg);
+    }
+
+    &::before,
+    &::after {
+      display: none;
     }
   }
 
   .features {
-    grid-template-columns: 1fr 1fr;
-
-    li:last-child:nth-child(3n+1) {
-      grid-column: auto;
-    }
-
-    li:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-    }
+    gap: 24px 36px;
   }
 
-  .home > .get {
+  .home > .features-section {
     margin-left: 24px;
     margin-right: 24px;
   }
@@ -593,35 +682,60 @@ $screen-gap: 24px;
   }
 
   .hero {
-    padding-top: 36px;
+    padding-top: 32px;
 
     p {
-      font-size: 17px;
+      font-size: 16px;
     }
   }
 
-  .stores a {
-    flex: 1 1 auto;
-    justify-content: center;
-  }
+  .hero .screens {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
 
-  .hero .screens img {
-    padding: 3px;
-    border-radius: 24px;
+    img,
+    img:nth-of-type(1),
+    img:nth-of-type(2),
+    img:nth-of-type(3) {
+      width: 100%;
+      max-width: 320px;
+    }
+
+    img:nth-of-type(1) {
+      transform: rotate(-1.5deg);
+    }
+
+    img:nth-of-type(3) {
+      transform: rotate(1.5deg);
+    }
   }
 
   .features {
     grid-template-columns: 1fr;
+  }
 
-    li:last-child:nth-child(odd) {
-      grid-column: auto;
+  .home > .features-section {
+    margin: 16px 16px 40px;
+    padding: 36px 20px 32px;
+
+    &::before,
+    &::after {
+      width: 72px;
+    }
+
+    &::before {
+      left: 20px;
+    }
+
+    &::after {
+      right: 20px;
     }
   }
 
   .home > .get {
-    margin: 8px 16px 64px;
-    padding: 48px 20px;
-    border-radius: 24px;
+    margin: 32px 16px 64px;
+    padding: 36px 20px 28px;
   }
 }
 
@@ -638,9 +752,12 @@ $screen-gap: 24px;
   margin: 0 0 36px;
   padding-bottom: 28px;
   border-bottom: 1px solid var(--rule);
-  font-size: clamp(34px, 4.4vw, 48px);
-  line-height: 1.08;
-  letter-spacing: -0.035em;
+  font-family: $face;
+  font-size: clamp(32px, 4.2vw, 46px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
 }
 
 .prose {
@@ -771,7 +888,8 @@ $screen-gap: 24px;
   padding: 48px 0 64px;
   border-top: 1px solid var(--rule);
   color: var(--quiet);
-  font-size: 15px;
+  font-family: $face;
+  font-size: 14px;
 
   a {
     color: var(--quiet);

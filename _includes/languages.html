@@ -32,6 +32,12 @@
   at four languages and nine at ten, permanently, because the four drafted
   documents will never leave that state. The inventory is said once per
   language, on that language's own home page, in that language.
+
+  AFTER THE LANGUAGES, THE GEOCITIES PAGE. It is the English home page drawn
+  as a personal homepage from 1998, and the row offers it as if it were one
+  more language. It is not in `site.languages`, so it has no `hreflang`, no
+  sitemap family and no French twin, and the checks that hold the languages to
+  the app's never see it. geocities/index.html draws the same row itself.
 {%- endcomment -%}
 {%- assign stem = page.path -%}
 {%- for l in site.languages -%}
@@ -60,4 +66,5 @@
       <a lang="{{ l.code }}" href="{{ home.url | relative_url }}">{{ l.name }}</a>
     {%- endif -%}
   {%- endfor -%}
+  <a href="{{ '/geocities/' | relative_url }}">geocities</a>
 </nav>

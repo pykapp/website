@@ -1,0 +1,218 @@
+---
+title: geocities
+description: Private photo sharing with the people you actually know, on a homepage from 1998.
+permalink: /geocities/
+layout: null
+lang: en
+---
+{%- comment -%}
+  The English home page drawn as a personal homepage from 1998. The language
+  row offers it beside English and français (_includes/languages.html), and
+  this page draws the same row with itself as the current one.
+
+  Its words are the home page's, in the same order, so a change to docs/index.md
+  is made here too. The few words of its own are the line at the top that says
+  what this page is, the ticker, the welcome, the starburst and the line under
+  the counter. The line at the top is there for somebody who arrives from a
+  shared link and would otherwise take the page for a parody or a fan page.
+
+  It has one look in light and dark alike, as those pages did, and its
+  animations stop for anybody who asks for less motion.
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  {% seo %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <style>
+    :root {
+      --blue: #4E56AB; --brick: #A43C31; --olive: #40690E; --teal: #096875;
+      --ink: #000000; --paper: #FFFFFF; --gray: #C0C0C0; --yellow: #FFFF66;
+      --lcd: #33FF66; --lcd-ground: #001A00;
+      --times: "Times New Roman", Times, serif;
+      --comic: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 12px 48px;
+      font-family: var(--times);
+      font-size: 17px;
+      line-height: 1.45;
+      color: var(--ink);
+      background-color: var(--blue);
+      background-image: conic-gradient(var(--brick) 0 25%, var(--olive) 0 50%, var(--teal) 0 75%, var(--blue) 0);
+      background-size: 48px 48px;
+    }
+    a { color: var(--blue); }
+    a:visited { color: #551A8B; }
+    a:focus-visible { outline: 3px dotted var(--brick); outline-offset: 2px; }
+    .page {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 16px 22px 26px;
+      background: var(--paper);
+      border: 4px outset var(--gray);
+    }
+    .languages { display: flex; justify-content: flex-end; gap: 14px; font-size: 14px; }
+    .languages [aria-current] { font-weight: bold; }
+    .costume { margin: 10px 0 0; padding: 6px 10px; background: var(--yellow); border: 1px dashed var(--ink); font-size: 14px; text-align: center; }
+    .top { display: grid; grid-template-columns: 110px 1fr 110px; align-items: center; gap: 12px; padding-top: 6px; }
+    .mark {
+      width: 96px; height: 96px; justify-self: center;
+      object-fit: cover; object-position: left center;
+      animation: spin 3.2s linear infinite;
+    }
+    @keyframes spin { from { transform: perspective(400px) rotateY(0deg); } to { transform: perspective(400px) rotateY(360deg); } }
+    .welcome {
+      margin: 0; text-align: center;
+      font: bold 40px/1.1 var(--comic); color: var(--brick);
+      text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 var(--teal);
+    }
+    .burst {
+      justify-self: center; width: 104px; height: 104px;
+      display: grid; place-items: center; text-align: center;
+      font: bold 17px/1.05 var(--comic); color: var(--brick); background: var(--yellow);
+      clip-path: polygon(50% 0,61% 14%,79% 6%,80% 25%,98% 27%,89% 43%,100% 58%,84% 66%,89% 85%,70% 84%,61% 100%,50% 88%,39% 100%,30% 84%,11% 85%,16% 66%,0 58%,11% 43%,2% 27%,20% 25%,21% 6%,39% 14%);
+      animation: pulse 1s steps(2) infinite;
+    }
+    @keyframes pulse { 50% { transform: scale(1.08) rotate(-6deg); } }
+    hr {
+      height: 6px; margin: 18px 0; border: 0;
+      background: linear-gradient(90deg, var(--blue) 0 25%, var(--brick) 0 50%, var(--olive) 0 75%, var(--teal) 0);
+    }
+    .ticker {
+      overflow: hidden; white-space: nowrap;
+      background: var(--ink); color: var(--yellow);
+      font: bold 16px/30px var(--comic); border: 2px inset var(--gray);
+    }
+    .ticker span { display: inline-block; padding-left: 100%; animation: tick 26s linear infinite; }
+    @keyframes tick { to { transform: translateX(-100%); } }
+    h1 { margin: 16px 0 12px; font-size: 32px; line-height: 1.2; text-align: center; text-wrap: balance; }
+    h2 { margin: 0 0 14px; font: bold 28px var(--comic); color: var(--teal); text-align: center; }
+    .lede { max-width: 66ch; margin: 0 auto 12px; }
+    .lede.strong { text-align: center; color: var(--brick); font-weight: bold; }
+    .blink { margin: 18px 0 0; text-align: center; font-weight: bold; color: var(--brick); animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { visibility: hidden; } }
+    .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 12px 0 4px; }
+    .b88 {
+      width: 88px; height: 31px; display: grid; place-items: center; text-align: center; text-decoration: none;
+      font: bold 10px/1.05 Verdana, Geneva, sans-serif; border: 2px outset var(--gray);
+    }
+    .b88, .b88:visited { color: var(--paper); }
+    .b88.app-store { background: var(--blue); }
+    .b88.google-play { background: var(--brick); }
+    .small { margin: 8px 0 0; text-align: center; font-size: 14px; font-style: italic; }
+    .shots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 8px; background: var(--gray); border: 3px ridge var(--gray); }
+    .shots figure { margin: 0; padding: 6px; background: var(--paper); border: 2px inset var(--gray); text-align: center; font-size: 13px; }
+    .shots img { display: block; width: 220px; max-width: 100%; height: auto; border: 2px solid var(--blue); }
+    .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 30px; margin: 0; padding: 0 8px; list-style: none; }
+    .diff li { position: relative; padding-left: 26px; }
+    .diff li::before {
+      content: ""; position: absolute; left: 0; top: 4px; width: 15px; height: 15px; border: 1px solid var(--ink);
+      background: conic-gradient(var(--brick) 0 25%, var(--olive) 0 50%, var(--teal) 0 75%, var(--blue) 0);
+    }
+    .diff strong { display: block; }
+    .more { margin: 18px 0 0; text-align: center; }
+    .get { text-align: center; }
+    .get p { max-width: 60ch; margin: 0 auto 10px; }
+    footer { display: grid; justify-items: center; gap: 8px; font-size: 14px; text-align: center; }
+    .counter { display: inline-flex; gap: 2px; padding: 3px; background: var(--ink); border: 2px inset var(--gray); }
+    .counter span { width: 16px; height: 24px; display: grid; place-items: center; background: var(--lcd-ground); color: var(--lcd); font: bold 18px "Courier New", monospace; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 0; padding: 0; list-style: none; }
+    @media (max-width: 640px) {
+      .top { grid-template-columns: 1fr; justify-items: center; }
+      .welcome { font-size: 32px; }
+      h1 { font-size: 26px; }
+      .diff { grid-template-columns: 1fr; }
+      .page { padding: 12px 14px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mark, .burst, .ticker span, .blink { animation: none; }
+      .ticker span { padding-left: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="languages" aria-label="language" lang="en">
+      <a lang="en" href="{{ '/' | relative_url }}">English</a>
+      <a lang="fr" href="{{ '/fr/' | relative_url }}">français</a>
+      <span aria-current="page">geocities</span>
+    </nav>
+    <p class="costume">This is the <em>people you know</em> home page, made to look like a personal homepage from 1998. <a href="{{ '/' | relative_url }}">See the usual version.</a></p>
+
+    <header class="top">
+      <img class="mark" src="{{ '/assets/lockup.svg' | relative_url }}" alt="" width="96" height="96">
+      <p class="welcome">Welcome to people you know!!</p>
+      <div class="burst" aria-hidden="true">no ads!</div>
+    </header>
+
+    <hr>
+    <div class="ticker" aria-hidden="true"><span>nothing you post is public ★ you choose who sees each post ★ no followers ★ no ads ★ nothing is ranked or suggested ★ shared albums for trips, weddings and birthdays ★</span></div>
+
+    <main>
+      <h1>Photos and short videos with the people you actually know, and nobody else.</h1>
+
+      <p class="lede">You joined social media to see your friends’ and family’s photos. Then the feed filled up with ads, influencers, strangers arguing in the comments, and videos that never end. Apps paid for by advertisers earn more the longer you scroll, so they’re built to keep you there: friends’ posts buried under suggested ones, notifications designed to pull you back, follower and view counts to chase, and controversy and division pushed to the top because they get the most comments. And somewhere along the way, posting anything personal stopped feeling safe.</p>
+
+      <p class="lede strong">Introducing <em>people you know</em>. Nothing you post is public, and you choose who sees each post.</p>
+
+      <p class="blink" aria-hidden="true">★ get the app ★</p>
+      <div class="buttons">
+        <a class="b88 app-store" href="https://apps.apple.com/app/id6812890714">Get it on the App Store</a>
+        <a class="b88 google-play" href="https://play.google.com/store/apps/details?id=app.pyk.android">Get it on Google Play</a>
+      </div>
+      <p class="small">Offered in the United States, Canada, New Zealand, Singapore and Japan, to people 18 or older.</p>
+
+      <hr>
+      <div class="shots">
+        <figure><img src="{{ '/screens/feed.jpg' | relative_url }}" alt="The feed, with a photo a friend shared with you and two others" width="696" height="1044">the feed</figure>
+        <figure><img src="{{ '/screens/who.jpg' | relative_url }}" alt="Choosing who sees a new post: everybody, or only the people you pick" width="696" height="1044">who sees this</figure>
+        <figure><img src="{{ '/screens/albums.jpg' | relative_url }}" alt="Shared albums for a trip, a day out and a birthday, each with the faces of the people in it" width="696" height="1044">shared albums</figure>
+      </div>
+
+      <hr>
+      <h2>What is different</h2>
+      <ul class="diff">
+        <li><strong>No followers, so no influencers and no comment farms.</strong> Every connection is mutual: you both agree to it. There are no public profiles.</li>
+        <li><strong>You choose who sees each post.</strong> Everybody you’re connected to, a group you made, or just a few people.</li>
+        <li><strong>No strangers in the comments.</strong> On a friend’s post, you only see comments from people you also know. In a shared album, everybody in it sees every comment.</li>
+        <li><strong>Nothing is ranked or suggested.</strong> Your feed is the posts people shared with you, newest first. A line tells you when you’re <em>all caught up</em>.</li>
+        <li><strong>Shared albums.</strong> For trips, weddings, birthdays and more. Everybody in an album can add photos, and everybody in it sees them. The person who makes an album can <em>invite by email</em>, even somebody who isn’t on the app yet.</li>
+        <li><strong>End-to-end encryption, with quantum-safe keys.</strong> Your photos, captions, comments and names are encrypted on your phone with keys we never see, built to hold up against quantum computers, so we can’t read them. The <a href="{{ '/privacy/#what-we-cannot-see' | relative_url }}">privacy policy</a> lists what is encrypted.</li>
+        <li><strong>No ads, no tracking, and nothing about you is sold.</strong> Settings has <em>export my data</em> and <em>delete my account</em>.</li>
+      </ul>
+      <p class="more"><a href="{{ '/how-it-works/' | relative_url }}">How it works</a> explains each part of the app.</p>
+
+      <hr>
+      <section class="get">
+        <h2>Get the app</h2>
+        <div class="buttons">
+          <a class="b88 app-store" href="https://apps.apple.com/app/id6812890714">Get it on the App Store</a>
+          <a class="b88 google-play" href="https://play.google.com/store/apps/details?id=app.pyk.android">Get it on Google Play</a>
+        </div>
+        <p>Install it and tap <em>create an account</em>. You sign up with your email address. You must be 18 or older.</p>
+        <p>The app is offered in the United States, Canada, New Zealand, Singapore and Japan.</p>
+      </section>
+    </main>
+
+    <hr>
+    <footer>
+      <span class="counter" aria-hidden="true"><span>-</span><span>-</span><span>-</span><span>-</span><span>-</span><span>-</span></span>
+      <span>This site has no analytics, so the counter stays blank.</span>
+      <ul class="footer-links">
+        <li><a href="{{ '/how-it-works/' | relative_url }}">How it works</a></li>
+        <li><a href="{{ '/terms/' | relative_url }}">Terms of use</a></li>
+        <li><a href="{{ '/privacy/' | relative_url }}">Privacy policy</a></li>
+        <li><a href="{{ '/moderation/' | relative_url }}">Moderation policy</a></li>
+      </ul>
+      <span>{{ site.company }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></span>
+    </footer>
+  </div>
+</body>
+</html>
