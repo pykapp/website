@@ -130,8 +130,8 @@ defaults:
 # OTHER, since nothing goes red on its own when somebody publishes an unreviewed
 # translation of a document people agree to.
 #
-# The list is empty, and that is a decision rather than an oversight. All four
-# documents exist in both languages, and neither version calls itself a
+# The four documents are not on it, and that is a decision rather than an
+# oversight. They exist in both languages, and neither version calls itself a
 # courtesy: the terms say plainly that the French is the version binding a
 # consumer in Québec, which is what Québec's French-first rule for a contract of
 # adhesion requires, and `Links` in the app resolves to the French document when
@@ -141,7 +141,13 @@ defaults:
 # TRANSLATED and not DRAFTED, so the text binding a Québec consumer was written
 # by somebody without a licence. One review before release covers both
 # languages, which is why it sits with the LLC rather than after launch.
+#
+# What is on it is the page for consumers in Argentina and Peru. It is written
+# in Spanish, which neither the app nor the rest of the site speaks, because
+# Peru's consumer law wants that information in Spanish and Argentina's wants
+# the two buttons the footer links to. It has no English or French version.
 drafted_not_translated:
+  - consumidores.md
 # The two files that say the apps may use passkeys for this website (DESIGN.md
 # §6): `assetlinks.json` names the Android app and the certificates it is
 # signed with, and `apple-app-site-association` names the iPhone app. Jekyll

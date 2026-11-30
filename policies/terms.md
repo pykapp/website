@@ -7,7 +7,7 @@ permalink: /terms/
 using it. They are short on purpose, and they are a contract: using the app
 means agreeing to them.
 
-**Last updated:** 14 November 2026.
+**Last updated:** 30 November 2026.
 
 ## Who we are
 
@@ -17,9 +17,9 @@ the party to these terms: *we* and *us* below mean that company.
 
 ## Where this is offered
 
-The app is offered in the United States, Canada, New Zealand, Singapore and
-Japan. We do not offer it elsewhere, and the store listings are limited to those
-five countries. If you use it from another country you do so on your own
+The app is offered in the United States, Canada, New Zealand, Singapore,
+Japan, Peru and Argentina. We do not offer it elsewhere, and the store listings
+are limited to those seven countries. If you use it from another country you do so on your own
 initiative, and the laws of that country may give you rights these terms do not
 describe.
 
@@ -50,6 +50,12 @@ store shows you before you pay. It renews by itself until you cancel it, which
 you do in that store, and the store's own terms decide refunds. If it ends, you
 keep everything you posted and everything else the app does; you just cannot
 post until you subscribe again.
+
+If you live in Argentina, you can also ask for your money back within ten days
+of buying a subscription. Ask the store first. If it refuses, write
+to us and we will refund you ourselves. [Consumers in Argentina and
+Peru](/consumidores/) says in Spanish how to cancel, how to ask for a refund
+and how to complain.
 
 ## What you agree to
 
@@ -175,8 +181,11 @@ under the Consumer Guarantees Act 1993. In Singapore, a limit on our liability
 holds only as far as it is reasonable under the Unfair Contract Terms Act. In
 Japan, the Consumer Contract Act does not let the first paragraph of this
 section exclude our liability to a consumer, so for a consumer in Japan that
-paragraph does not apply and the one after it limits our liability instead. So
-parts of the two sections above do not apply to everybody who reads them.
+paragraph does not apply and the one after it limits our liability instead. In
+Argentina and Peru, consumer law voids a clause that excludes or limits a
+business's liability, so for a consumer in either country neither of the
+first two paragraphs of this section applies. So parts of the two sections
+above do not apply to everybody who reads them.
 
 ## Ending it
 
@@ -200,8 +209,11 @@ That clause cannot take away the protections of the consumer law where you
 live, and we are not going to pretend otherwise. **If you are a consumer in
 Québec you may bring proceedings in Québec**, and Québec law makes a clause in
 a contract like this one requiring you to go elsewhere void rather than merely
-unattractive. The same is true anywhere else whose consumer law says so. Where
-your own law and this clause disagree, your own law wins.
+unattractive. **If you are a consumer in Argentina or Peru, you may bring
+proceedings where you live**, and in Peru you can always complain to Indecopi,
+the consumer protection authority. The same is true anywhere else whose
+consumer law says so. Where your own law and this clause disagree, your own
+law wins.
 
 ## The rest
 
@@ -214,3 +226,6 @@ only to whoever takes over the service, as *If the company is sold* describes.
 ## Contact
 
 pykapp+hello@proton.me
+
+Write to the same address with a complaint. We answer every complaint within 15
+working days.

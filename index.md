@@ -25,8 +25,8 @@ sees each post.
 [Get it on Google Play](https://play.google.com/store/apps/details?id=app.pyk.android)
 {: .stores}
 
-Offered in the United States, Canada, New Zealand, Singapore and Japan, to
-people 18 or older.
+Offered in the United States, Canada, New Zealand, Singapore, Japan, Peru and
+Argentina, to people 18 or older.
 {: .offered}
 
 </div>
@@ -78,7 +78,7 @@ people 18 or older.
 Install it and tap *create an account*. You sign up with your email address.
 You must be 18 or older.
 
-The app is offered in the United States, Canada, New Zealand, Singapore and
-Japan.
+The app is offered in the United States, Canada, New Zealand, Singapore,
+Japan, Peru and Argentina.
 
 </section>

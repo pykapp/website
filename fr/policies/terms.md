@@ -11,7 +11,7 @@ permalink: /fr/conditions/
 conditions pour l'utiliser. Elles sont courtes exprès, et ce sont un
 contrat&#160;: utiliser l'application, c'est les accepter.
 
-**Dernière mise à jour&#160;:** 14 novembre 2026.
+**Dernière mise à jour&#160;:** 30 novembre 2026.
 
 ## Qui nous sommes
 
@@ -23,8 +23,8 @@ responsabilité limitée du Texas, au 2222 N Alamo St #118, San Antonio, TX
 ## Où ceci est proposé
 
 L'application est proposée aux États-Unis, au Canada, en Nouvelle-Zélande, à
-Singapour et au Japon. Nous ne la proposons pas ailleurs, et les fiches des
-magasins sont limitées à ces cinq pays. Si vous l'utilisez depuis un autre pays,
+Singapour, au Japon, au Pérou et en Argentine. Nous ne la proposons pas
+ailleurs, et les fiches des magasins sont limitées à ces sept pays. Si vous l'utilisez depuis un autre pays,
 c'est de votre propre initiative, et le droit de ce pays peut vous donner des
 droits que ces conditions ne décrivent pas.
 
@@ -59,6 +59,12 @@ ce que vous l'annuliez, ce qui se fait dans cette boutique, et ce sont les
 conditions de la boutique qui décident des remboursements. S'il prend fin, vous
 gardez tout ce que vous avez publié et tout ce que fait l'application&#160;;
 vous ne pouvez simplement plus publier avant de vous abonner de nouveau.
+
+Si vous vivez en Argentine, vous pouvez aussi demander à être remboursé dans
+les dix jours qui suivent l'achat d'un abonnement. Demandez-le d'abord à la
+boutique. Si elle refuse, écrivez-nous et nous vous rembourserons nous-mêmes.
+[Consommateurs en Argentine et au Pérou](/consumidores/) dit en espagnol
+comment annuler, comment demander un remboursement et comment vous plaindre.
 
 ## Ce que vous acceptez
 
@@ -208,8 +214,11 @@ Terms Act. Au Japon, la loi sur les contrats de consommation (Consumer Contract
 Act) ne permet pas au premier paragraphe de cette section d'exclure notre
 responsabilité envers un consommateur&#160;; pour un consommateur au Japon, ce
 paragraphe ne s'applique donc pas, et c'est le suivant qui limite notre
-responsabilité à la place. Des parties des deux sections ci-dessus ne
-s'appliquent donc pas à tout le monde qui les lit.
+responsabilité à la place. En Argentine et au Pérou, le droit de la
+consommation rend nulle une clause qui exclut ou limite la responsabilité
+d'une entreprise&#160;; pour un consommateur dans l'un de ces deux pays, aucun des
+deux premiers paragraphes de cette section ne s'applique donc. Des parties des
+deux sections ci-dessus ne s'appliquent donc pas à tout le monde qui les lit.
 
 ## Y mettre fin
 
@@ -236,8 +245,11 @@ Cette clause ne peut pas retirer les protections du droit de la consommation de
 l'endroit où vous vivez, et nous n'allons pas prétendre le contraire. **Si vous
 êtes un consommateur au Québec, vous pouvez agir en justice au Québec**, et le
 droit québécois rend nulle, et pas seulement peu attrayante, une clause d'un
-contrat comme celui-ci qui vous obligerait à aller ailleurs. Il en va de même
-partout où le droit de la consommation le prévoit. Là où votre propre droit et
+contrat comme celui-ci qui vous obligerait à aller ailleurs. **Si vous êtes un
+consommateur en Argentine ou au Pérou, vous pouvez agir en justice là où vous
+vivez**, et au Pérou vous pouvez toujours vous plaindre à l'Indecopi,
+l'autorité de protection des consommateurs. Il en va de même partout où le
+droit de la consommation le prévoit. Là où votre propre droit et
 cette clause divergent, c'est votre droit qui l'emporte.
 
 ## Le reste
@@ -253,3 +265,6 @@ transférer qu'à qui reprend le service, comme le décrit
 ## Contact
 
 pykapp+hello@proton.me
+
+Écrivez à la même adresse pour une plainte. Nous répondons à chaque plainte
+dans les 15 jours ouvrables.

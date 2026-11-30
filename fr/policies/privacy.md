@@ -13,7 +13,7 @@ sujet, ce que nous ne pouvons pas voir, et ce qui se passe quand vous partez.
 Elle est écrite pour être lue, pas survolée&#160;; elle est courte parce qu'il
 n'y a pas grand-chose à dire.
 
-**Dernière mise à jour&#160;:** 26 novembre 2026.
+**Dernière mise à jour&#160;:** 30 novembre 2026.
 
 ## Qui est responsable, et où ceci s'applique
 
@@ -28,8 +28,14 @@ personnels, et on la joint à cette adresse ou à **pykapp+privacy@proton.me**,
 qui est aussi la façon de nous joindre au sujet de tout ce qui est sur cette
 page.
 
+La même personne est aussi notre représentant pour le Pérou au sens de sa loi
+sur la protection des données personnelles, aux mêmes adresses. Nous
+inscrivons notre base de données des comptes au registre national de la
+protection des données personnelles du Pérou et au registre national des
+bases de données personnelles de l'Argentine.
+
 L'application est proposée aux États-Unis, au Canada, en Nouvelle-Zélande, à
-Singapour et au Japon. Le droit de la protection des renseignements personnels
+Singapour, au Japon, au Pérou et en Argentine. Le droit de la protection des renseignements personnels
 du pays où vous vivez s'applique à ce que nous faisons de vos
 renseignements&#160;:
 
@@ -39,7 +45,11 @@ renseignements&#160;:
 - en Nouvelle-Zélande, le Privacy Act 2020&#160;;
 - à Singapour, le Personal Data Protection Act 2012&#160;;
 - au Japon, la loi sur la protection des renseignements personnels (Act on the
-  Protection of Personal Information).
+  Protection of Personal Information)&#160;;
+- au Pérou, la loi sur la protection des données personnelles (loi 29733) et
+  son règlement&#160;;
+- en Argentine, la loi sur la protection des données personnelles
+  (loi 25.326).
 
 ## La version en une phrase
 
@@ -356,8 +366,17 @@ tiers que nous utilisons*.
 **Si vous vivez hors des États-Unis, vos renseignements sont détenus à
 l'extérieur de votre pays**, et tant qu'ils y sont ils relèvent du droit des
 États-Unis, y compris des demandes légales des autorités américaines. Nous vous
-le disons parce que la Loi 25 et le droit japonais l'exigent et parce que c'est
-le genre de chose que vous devriez pouvoir apprendre sans le demander.
+le disons parce que la Loi 25 et le droit du Japon, du Pérou et de l'Argentine
+l'exigent et parce que c'est le genre de chose que vous devriez pouvoir
+apprendre sans le demander.
+
+Le droit de l'Argentine et celui du Pérou permettent d'envoyer des
+renseignements vers un pays comme les États-Unis avec votre consentement. Si
+vous vivez en Argentine ou au Pérou, créer un compte est donc votre accord pour
+que ce que vous nous donnez soit envoyé et détenu aux États-Unis, et pour que
+les courriels que vous nous envoyez soient gardés en Suisse, comme le dit cette
+section. Vous
+pouvez retirer cet accord en supprimant votre compte.
 
 Ce qu'une telle demande pourrait atteindre est ce que cette page dit déjà que
 nous détenons&#160;: les fichiers chiffrés et les clés verrouillées, que nous ne
@@ -371,7 +390,7 @@ y répond.
 
 Les États-Unis n'ont pas de loi nationale unique sur la protection des
 renseignements personnels comme celles du Canada, de la Nouvelle-Zélande, de
-Singapour et du Japon, ni d'autorité nationale comparable aux leurs. La vie
+Singapour, du Japon, du Pérou et de l'Argentine, ni d'autorité nationale comparable aux leurs. La vie
 privée y est protégée par des lois fédérales qui couvrent chacune un genre de
 renseignement, par les lois que certains États ont adoptées, et par la Federal
 Trade Commission, qui peut agir contre une société qui ne tient pas les
@@ -470,12 +489,14 @@ puis&#160;:
   vos publications, vos légendes, les commentaires sur vos publications et les
   pseudos de vos relations. Votre téléphone les déchiffre, parce que nous ne
   pouvons pas les lire. Pour une copie de ce que nous pouvons lire au sujet de
-  votre compte, écrivez-nous et nous l'enverrons sous quatre semaines.
+  votre compte, écrivez-nous et nous l'enverrons sous dix jours.
   *Exporter vos données* dit ce que contient le dossier, ce que contient la
   copie que nous envoyons, et ce que cette copie laisse de côté.
 - **Le corriger.** Votre pseudo et votre nom affiché sont à vous de changer
   dans l'application. Il n'y a pas grand-chose d'autre que nous détenions et
-  que vous pourriez corriger, parce que nous détenons très peu.
+  que vous pourriez corriger, parce que nous détenons très peu. Si vous nous
+  demandez de corriger quelque chose, nous le faisons dans les cinq jours
+  ouvrables.
 - **Le supprimer.** *paramètres → supprimer mon compte*, ou [cette
   page](/fr/supprimer-votre-compte/) si vous ne pouvez pas atteindre
   l'application. Immédiat, et non réversible.
@@ -491,6 +512,10 @@ puis&#160;:
   - à Singapour, la Personal Data Protection Commission&#160;;
   - au Japon, la Commission de protection des renseignements personnels
     (Personal Information Protection Commission)&#160;;
+  - au Pérou, l'Autorité nationale de protection des données personnelles,
+    au ministère de la Justice et des Droits de la personne&#160;;
+  - en Argentine, l'Agence d'accès à l'information publique (Agencia de
+    Acceso a la Información Pública)&#160;;
   - aux États-Unis, le procureur général de votre État.
 
 Pour demander quoi que ce soit de cela, écrivez à pykapp+privacy@proton.me
@@ -498,8 +523,18 @@ depuis l'adresse de votre compte. Si votre compte n'a pas d'adresse, écrivez
 depuis n'importe quelle adresse en donnant votre pseudo, et nous vous
 demanderons quelque chose que seul le propriétaire du compte pourrait savoir.
 Nous ne facturons rien de tout cela, nous ne vous ferons pas justifier votre
-demande, et nous répondons dès que nous le pouvons et sous quatre semaines au
-plus tard.
+demande, et nous répondons dès que nous le pouvons et sous dix jours au plus
+tard.
+
+L'autorité argentine demande à chaque entreprise d'afficher cet avis dans les
+mots mêmes de l'autorité&#160;:
+
+> LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de
+> Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y
+> reclamos que interpongan quienes resulten afectados en sus derechos por
+> incumplimiento de las normas vigentes en materia de protección de datos
+> personales.
+{: lang="es"}
 
 ## Si quelque chose tourne mal
 
@@ -508,7 +543,8 @@ quelqu'un à qui ils ne devraient pas, nous le dirons aux autorités qui doivent
 l'être, dans le délai que chacune accorde. S'il y a un risque réel de préjudice
 sérieux pour vous, nous vous le dirons aussi, rapidement et en mots
 simples&#160;: ce qui s'est passé, ce que cela a atteint, et ce que vous pouvez
-faire. Nous tiendrons un registre de ces
+faire. Si vous vivez au Pérou, nous vous le dirons dans les 48 heures chaque
+fois que cela touche vos droits, que le risque soit sérieux ou non. Nous tiendrons un registre de ces
 incidents qu'ils atteignent ce seuil ou non, parce que la Loi 25 l'exige et
 parce qu'un incident que personne n'a noté est un incident dont personne
 n'apprend.
@@ -837,7 +873,7 @@ qu'énumère *Ce que nous pouvons voir*. Pour en obtenir une copie, écrivez à
 pykapp+privacy@proton.me depuis l'adresse de votre compte. Si votre compte n'a
 pas d'adresse, écrivez depuis n'importe quelle adresse en donnant votre
 pseudo, et nous vous demanderons quelque chose que seul le titulaire du compte
-peut savoir. Nous l'enverrons sous quatre semaines, en un seul fichier JSON.
+peut savoir. Nous l'enverrons sous dix jours, en un seul fichier JSON.
 C'est du texte, que n'importe quel éditeur de texte ou navigateur web ouvre.
 Dans ce fichier&#160;:
 

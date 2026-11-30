@@ -8,7 +8,7 @@ know. This page says what we hold about you, what we cannot see, and what
 happens when you leave. It is written to be read, not skimmed; it is short
 because there is not much to say.
 
-**Last updated:** 26 November 2026.
+**Last updated:** 30 November 2026.
 
 ## Who is responsible, and where this applies
 
@@ -22,8 +22,13 @@ The same person is in charge of protecting personal information, at that
 address or at **pykapp+privacy@proton.me**, which is also the way to reach us
 about anything else on this page.
 
-The app is offered in the United States, Canada, New Zealand, Singapore and
-Japan. The privacy law of the country you live in applies to what we do with
+The same person is also our representative for Peru under its personal data
+protection law, at the same addresses. We register our database of accounts
+in Peru's National Register of Personal Data Protection and in Argentina's
+National Register of Personal Databases.
+
+The app is offered in the United States, Canada, New Zealand, Singapore,
+Japan, Peru and Argentina. The privacy law of the country you live in applies to what we do with
 your information:
 
 - in the United States, the law of the state you live in;
@@ -31,7 +36,9 @@ your information:
   Law 25;
 - in New Zealand, the Privacy Act 2020;
 - in Singapore, the Personal Data Protection Act 2012;
-- in Japan, the Act on the Protection of Personal Information.
+- in Japan, the Act on the Protection of Personal Information;
+- in Peru, the Personal Data Protection Law (Law 29733) and its regulation;
+- in Argentina, the Personal Data Protection Law (Law 25.326).
 
 ## The one-sentence version
 
@@ -294,8 +301,14 @@ us are kept in our mailbox in Switzerland, as *Third parties we use* says.
 **If you live outside the United States, your information is held outside your
 country**, and while it is there it is subject to United States law, including
 lawful requests by US authorities. We are telling you because Québec's Law 25
-and Japan's privacy law require it and because it is the kind of thing you
-should be able to find out without asking.
+and the privacy laws of Japan, Peru and Argentina require it and because it is
+the kind of thing you should be able to find out without asking.
+
+Argentina's and Peru's laws let information go to a country like the United
+States with your consent. So if you live in Argentina or Peru, making an
+account is your agreement to what you give us being sent to and held in the
+United States, and to the emails you send us being kept in Switzerland, as
+this section says. You can withdraw that agreement by deleting your account.
 
 What such a request could reach is what this page already says we hold: the
 encrypted files and the locked keys, neither of which we can open, and the
@@ -306,7 +319,7 @@ could do is a different question, and [how it works](/how-it-works/#what-the-enc
 answers it.
 
 The United States has no single national privacy law of the kind Canada, New
-Zealand, Singapore and Japan have, and no national privacy regulator like
+Zealand, Singapore, Japan, Peru and Argentina have, and no national privacy regulator like
 theirs. Privacy there is protected by federal laws that each cover one kind of
 information, by the privacy laws some states have passed, and by the Federal
 Trade Commission, which can act against a company that breaks the promises its
@@ -389,11 +402,12 @@ We keep what is above for as long as your account exists, and then:
   your captions, the comments on your posts and the handles of your
   connections. Your phone decrypts them, because we cannot read them. For a
   copy of what we can read about your account, write to us and we will send
-  it within four weeks. *Exporting your data* says what is in the folder, what
+  it within ten days. *Exporting your data* says what is in the folder, what
   is in the copy we send, and what that copy leaves out.
 - **Correct it.** Your handle and your display name are yours to change in the
   app. There is very little else we hold that you could correct, because we
-  hold very little.
+  hold very little. If you ask us to correct something, we do it within five
+  working days.
 - **Delete it.** *settings → delete my account*, or [this
   page](/delete-account/) if you cannot reach the app. Immediate, and not
   reversible.
@@ -406,13 +420,27 @@ We keep what is above for as long as your account exists, and then:
   - in New Zealand, the Office of the Privacy Commissioner;
   - in Singapore, the Personal Data Protection Commission;
   - in Japan, the Personal Information Protection Commission;
+  - in Peru, the National Authority for Personal Data Protection, at the
+    Ministry of Justice and Human Rights;
+  - in Argentina, the Agency for Access to Public Information (Agencia de
+    Acceso a la Información Pública);
   - in the United States, your state attorney general.
 
 To ask for any of this, write to pykapp+privacy@proton.me from the address on
 your account. If your account has no address, write from any address and give
 your handle, and we will ask you for something only the account's owner could
 know. We do not charge for any of it, we will not make you justify asking, and
-we answer as soon as we can and within four weeks at the latest.
+we answer as soon as we can and within ten days at the latest.
+
+Argentina's regulator asks every company to show this notice in the
+regulator's own words:
+
+> LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de
+> Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y
+> reclamos que interpongan quienes resulten afectados en sus derechos por
+> incumplimiento de las normas vigentes en materia de protección de datos
+> personales.
+{: lang="es"}
 
 ## If something goes wrong
 
@@ -420,7 +448,8 @@ If personal information we hold is lost or reaches somebody it should not, we
 will tell the regulators that have to be told, within the time each of them
 allows. If there is a real risk of serious harm to you, we will tell you too,
 promptly and in plain words: what happened, what it reached, and what you can
-do. We will keep a record of such incidents whether or not they reach that
+do. If you live in Peru, we tell you within 48 hours whenever it affects your
+rights, whether or not the risk is serious. We will keep a record of such incidents whether or not they reach that
 bar, because Québec's Law 25 requires one and because an
 incident nobody wrote down is one nobody learns from.
 
@@ -690,7 +719,7 @@ The folder does not hold what we can read about your account, which *What we
 can see* lists. For a copy of that, write to pykapp+privacy@proton.me from the
 address on your account. If your account has no address, write from any
 address and give your handle, and we will ask you for something only the
-account's owner could know. We will send it within four weeks, as one JSON
+account's owner could know. We will send it within ten days, as one JSON
 file. That is plain text, and any text editor or web browser opens it. In it:
 
 - other people are named by their handles;

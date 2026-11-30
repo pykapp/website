@@ -27,8 +27,8 @@ choisissez qui voit chaque publication.
 [Disponible sur Google Play](https://play.google.com/store/apps/details?id=app.pyk.android)
 {: .stores}
 
-Proposée aux États-Unis, au Canada, en Nouvelle-Zélande, à Singapour et au
-Japon, aux personnes de 18 ans ou plus.
+Proposée aux États-Unis, au Canada, en Nouvelle-Zélande, à Singapour, au
+Japon, au Pérou et en Argentine, aux personnes de 18 ans ou plus.
 {: .offered}
 
 </div>
@@ -87,6 +87,6 @@ Installez-la et touchez *créer un compte*. Vous vous inscrivez avec votre
 adresse de courriel. Vous devez avoir 18 ans ou plus.
 
 L'application est proposée aux États-Unis, au Canada, en Nouvelle-Zélande, à
-Singapour et au Japon.
+Singapour, au Japon, au Pérou et en Argentine.
 
 </section>
