@@ -907,17 +907,35 @@ $tick-b: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1fr 1.6fr;
+  grid-template-columns: 1fr 1.6fr 1fr;
   gap: 40px;
 }
 
 .footer-consumers {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
-  margin: 0;
-  font-size: 13px;
+  p {
+    margin: 0 0 12px;
+    color: var(--ink);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0 0 12px;
+  }
+}
+
+@media screen and (max-width: #{$lap}) {
+  .footer-grid {
+    grid-template-columns: 1fr 1.6fr;
+  }
+
+  .footer-consumers {
+    grid-column: 2;
+  }
 }
 
 .footer-about p {
@@ -942,6 +960,10 @@ $tick-b: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  .footer-consumers {
+    grid-column: auto;
   }
 
   .footer-links {
