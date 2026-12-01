@@ -8,7 +8,7 @@
 
   The footer's Spanish line is Argentina's: its consumer law wants the two
   buttons and the national complaint form linked from the first page anybody
-  opens, in those words. /consumidores/ is the page they lead to.
+  opens, in those words. /es/consumidores/ is the page they lead to.
 
   Every variable here is prefixed `frame_`, because a Liquid `assign` inside an
   include writes to the page's one scope: languages.html assigns `home`,
@@ -67,8 +67,8 @@
         {%- endfor -%}
       </ul>
       <p class="footer-consumers" lang="es">
-        <a href="{{ '/consumidores/#arrepentimiento' | relative_url }}">BOTÓN DE ARREPENTIMIENTO</a>
-        <a href="{{ '/consumidores/#baja' | relative_url }}">BOTÓN DE BAJA DE SERVICIO</a>
+        <a href="{{ '/es/consumidores/#arrepentimiento' | relative_url }}">BOTÓN DE ARREPENTIMIENTO</a>
+        <a href="{{ '/es/consumidores/#baja' | relative_url }}">BOTÓN DE BAJA DE SERVICIO</a>
         <a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor/formulario">Defensa de las y los Consumidores. Para reclamos ingrese aquí</a>
       </p>
     </div>

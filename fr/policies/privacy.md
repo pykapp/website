@@ -201,10 +201,10 @@ Pour livrer une photo aux bonnes personnes, nous détenons, en clair&#160;:
   premiers jours du compte, et nous gardons la première réponse sans jamais la
   mettre à jour. Elle ne dit rien de ce que vous faites dans
   l'application&#160;;
-- la langue de votre application, français ou anglais, pour que les avis que
-  nous envoyons à tout le monde par courriel soient dans votre langue. Votre
-  téléphone l'envoie chaque fois que l'application s'ouvre, donc elle change
-  quand vous changez la langue de l'application&#160;;
+- la langue de votre application, français, anglais ou espagnol, pour que les
+  avis que nous envoyons à tout le monde par courriel soient dans votre langue.
+  Votre téléphone l'envoie chaque fois que l'application s'ouvre, donc elle
+  change quand vous changez la langue de l'application&#160;;
 - pour chaque avis que nous publions dans l'application pour tout le
   monde&#160;: le moment où l'application vous l'a montré pour la première fois,
   celui où vous l'avez fermé, et celui où nous vous l'avons envoyé par

@@ -163,9 +163,9 @@ To deliver a photo to the right people we hold, in the clear:
   click. Only the phone you made your account on sends it, in the account's
   first eight days, and we keep the first answer and never update it. It says
   nothing about what you do in the app;
-- the language your app is set to, English or French, so that the notices we
-  email everybody are in your language. Your phone sends it each time the app
-  opens, so it changes when you change the app's language;
+- the language your app is set to, English, French or Spanish, so that the
+  notices we email everybody are in your language. Your phone sends it each
+  time the app opens, so it changes when you change the app's language;
 - for each notice we post in the app for everybody: when the app first showed
   it to you, when you dismissed it, and when we emailed it to you;
 - the name of any change to the app that we switched on for your account before

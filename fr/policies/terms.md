@@ -30,13 +30,16 @@ droits que ces conditions ne décrivent pas.
 
 ## La langue de ces conditions
 
-Ces conditions sont publiées en anglais et en français, et les deux sont censées
-dire la même chose. **Si vous êtes un consommateur au Québec, c'est la version
-française qui vous lie**, et c'est la version vers laquelle l'application
-renvoie quand elle est en français. Nous ne vous demandons pas d'accepter la
-version anglaise à la place. Partout ailleurs, c'est la version anglaise qui
-lie. Si les deux diffèrent un jour, c'est une erreur de notre part et non un
-choix, et nous la corrigerons.
+Ces conditions sont publiées en anglais, en français et en espagnol, et les
+trois sont censées dire la même chose. **Si vous êtes un consommateur au
+Québec, c'est la version française qui vous lie**, et c'est la version vers
+laquelle l'application renvoie quand elle est en français. **Si vous êtes un
+consommateur en Argentine ou au Pérou, c'est la version espagnole qui vous
+lie**, et c'est la version vers laquelle l'application renvoie quand elle est
+en espagnol. Nous ne vous demandons pas d'accepter la version anglaise à la
+place. Partout ailleurs, c'est la version anglaise qui lie. Si elles diffèrent
+un jour, c'est une erreur de notre part et non un choix, et nous la
+corrigerons.
 
 ## Qui peut l'utiliser
 
@@ -63,8 +66,8 @@ vous ne pouvez simplement plus publier avant de vous abonner de nouveau.
 Si vous vivez en Argentine, vous pouvez aussi demander à être remboursé dans
 les dix jours qui suivent l'achat d'un abonnement. Demandez-le d'abord à la
 boutique. Si elle refuse, écrivez-nous et nous vous rembourserons nous-mêmes.
-[Consommateurs en Argentine et au Pérou](/consumidores/) dit en espagnol
-comment annuler, comment demander un remboursement et comment vous plaindre.
+[Consommateurs en Argentine et au Pérou](/fr/consommateurs/) dit comment
+annuler, comment demander un remboursement et comment vous plaindre.
 
 ## Ce que vous acceptez
 

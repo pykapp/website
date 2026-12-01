@@ -21,9 +21,9 @@ sitemap: false
   the sender's code in the fragment, which goes on to Android as a query.
 
   Without the script, and for any address that is not a handle, it says
-  nothing is here. It picks English or French the way the app does, by the
-  first subtag of the browser's language, and by /fr/ for a missing French
-  page. One language is shown at a time.
+  nothing is here. It picks English, French or Spanish the way the app does,
+  by the first subtag of the browser's language, and by /fr/ or /es/ for a
+  missing French or Spanish page. One language is shown at a time.
 {%- endcomment -%}
 <!DOCTYPE html>
 <html lang="en">
@@ -63,6 +63,14 @@ sitemap: false
       </div>
     </section>
 
+    <section class="hero" data-show="missing" data-lang="es" hidden>
+      <div>
+        <h1>Página no encontrada</h1>
+        <p>No hay nada en esta dirección.</p>
+        <p class="stores"><a href="{{ '/es/' | relative_url }}">Ir al inicio</a></p>
+      </div>
+    </section>
+
     <section class="hero" data-show="handle" data-lang="en" hidden>
       <div>
         <h1>Add <span data-handle></span> on people you know</h1>
@@ -86,6 +94,18 @@ sitemap: false
         </p>
       </div>
     </section>
+
+    <section class="hero" data-show="handle" data-lang="es" hidden>
+      <div>
+        <h1>Agregue a <span data-handle></span> en people you know</h1>
+        <p>Abra este enlace en su teléfono. Si la aplicación está instalada, le pregunta si quiere agregar a <span data-handle></span>.</p>
+        <p>Si no lo está, instale la aplicación, toque <em>crear una cuenta</em> y vuelva a abrir este enlace.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/app/id6812890714" data-store="apple">Descargar en el App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=app.pyk.android" data-store="google">Disponible en Google Play</a>
+        </p>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -102,18 +122,24 @@ sitemap: false
       var invited = /(?:^#|&)i=([a-z0-9]{1,32})(?:&|$)/.exec(location.hash.toLowerCase());
       var invitation = invited ? "?i=" + invited[1] : "";
       var spoken = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-      var lang = path.indexOf("/fr/") === 0 || spoken.toLowerCase().split(/[-_]/)[0] === "fr" ? "fr" : "en";
+      var first = spoken.toLowerCase().split(/[-_]/)[0];
+      var lang = path.indexOf("/fr/") === 0 ? "fr"
+        : path.indexOf("/es/") === 0 ? "es"
+        : first === "fr" || first === "es" ? first
+        : "en";
       var show = handle ? "handle" : "missing";
 
       document.documentElement.lang = lang;
       document.querySelectorAll("[data-show]").forEach(function (section) {
         section.hidden = section.dataset.show !== show || section.dataset.lang !== lang;
       });
-      if (lang === "fr") document.querySelector("[data-home]").setAttribute("href", "{{ '/fr/' | relative_url }}");
+      var home = { fr: "{{ '/fr/' | relative_url }}", es: "{{ '/es/' | relative_url }}" }[lang];
+      if (home) document.querySelector("[data-home]").setAttribute("href", home);
       if (!handle) return;
 
       document.querySelectorAll("[data-handle]").forEach(function (word) { word.textContent = handle; });
-      document.title = (lang === "fr" ? "Ajoutez " + handle + " sur " : "Add " + handle + " on ") + "{{ site.title }}";
+      var title = { en: ["Add ", " on "], fr: ["Ajoutez ", " sur "], es: ["Agregue a ", " en "] }[lang];
+      document.title = title[0] + handle + title[1] + "{{ site.title }}";
 
       var agent = navigator.userAgent;
       var iPhone = /iPhone|iPad|iPod/.test(agent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);

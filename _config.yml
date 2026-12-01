@@ -60,6 +60,9 @@ baseurl: ""
 # the em dash rule is untouched rather than excepted. Each page is held to its
 # own language's dash and to no other's, which is what catches the English
 # habit being carried into French prose by somebody translating quickly.
+# Spanish closes the em dash against the words as English does, because a space
+# beside an em dash is never written here, so the two share one and neither is
+# held to the other's (§14 1030).
 # `label` is that row's name for a screen reader, in that language for the same
 # reason `name` is: a hard-coded English `aria-label` on a French page is the
 # one word on it nobody translated. `dir` is the URL prefix, empty for the language that holds the root. English
@@ -83,6 +86,13 @@ languages:
     label: langue
     incise: "–"
     dir: fr
+    complete: true
+  - code: es
+    spoken: Spanish
+    name: español
+    label: idioma
+    incise: "—"
+    dir: es
     complete: true
 
 # THE SCOPE IS MATCHED AGAINST THE SOURCE PATH, which is worth writing down
@@ -123,6 +133,10 @@ defaults:
       path: "fr"
     values:
       lang: fr
+  - scope:
+      path: "es"
+    values:
+      lang: es
 
 # Documents that exist in the default language and in no other, because they are
 # DRAFTED rather than translated: a policy is a legal document whose wording is
@@ -130,24 +144,20 @@ defaults:
 # OTHER, since nothing goes red on its own when somebody publishes an unreviewed
 # translation of a document people agree to.
 #
-# The four documents are not on it, and that is a decision rather than an
-# oversight. They exist in both languages, and neither version calls itself a
+# The list is empty, and that is a decision rather than an oversight. All four
+# documents exist in English, French and Spanish, and no version calls itself a
 # courtesy: the terms say plainly that the French is the version binding a
 # consumer in Québec, which is what Québec's French-first rule for a contract of
-# adhesion requires, and `Links` in the app resolves to the French document when
-# the app is in French so that the version that binds is the one remitted.
+# adhesion requires. The Spanish binds a consumer in Argentina or Peru as the
+# French binds one in Québec. `Links` in the app resolves to the document in
+# the app's language, so the version that binds is the one remitted.
 #
-# What that costs is on the open register and not hidden here: the French was
-# TRANSLATED and not DRAFTED, so the text binding a Québec consumer was written
-# by somebody without a licence. One review before release covers both
-# languages, which is why it sits with the LLC rather than after launch.
-#
-# What is on it is the page for consumers in Argentina and Peru. It is written
-# in Spanish, which neither the app nor the rest of the site speaks, because
-# Peru's consumer law wants that information in Spanish and Argentina's wants
-# the two buttons the footer links to. It has no English or French version.
+# What that costs is on the open register and not hidden here: the French and
+# the Spanish were TRANSLATED and not DRAFTED, so the text binding a consumer
+# in Québec, Argentina or Peru was written by somebody without a licence. One
+# review before release covers every language, which is why it sits with the
+# LLC rather than after launch.
 drafted_not_translated:
-  - consumidores.md
 # The two files that say the apps may use passkeys for this website (DESIGN.md
 # §6): `assetlinks.json` names the Android app and the certificates it is
 # signed with, and `apple-app-site-association` names the iPhone app. Jekyll

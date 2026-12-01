@@ -25,12 +25,14 @@ describe.
 
 ## The language of these terms
 
-These terms are published in English and in French, and the two are meant to
-say the same thing. **If you are a consumer in Québec, the French version is the
-one that binds you**, and it is the version this app links to when the app is
-in French. We do not ask you to agree to the English one instead. Everywhere
-else the English version binds. If the two ever differ, that is a mistake of
-ours rather than a choice, and we will correct it.
+These terms are published in English, in French and in Spanish, and the three
+are meant to say the same thing. **If you are a consumer in Québec, the French
+version is the one that binds you**, and it is the version this app links to
+when the app is in French. **If you are a consumer in Argentina or Peru, the
+Spanish version is the one that binds you**, and it is the version this app
+links to when the app is in Spanish. We do not ask you to agree to the English
+one instead. Everywhere else the English version binds. If they ever differ,
+that is a mistake of ours rather than a choice, and we will correct it.
 
 ## Who may use it
 
@@ -54,8 +56,8 @@ post until you subscribe again.
 If you live in Argentina, you can also ask for your money back within ten days
 of buying a subscription. Ask the store first. If it refuses, write
 to us and we will refund you ourselves. [Consumers in Argentina and
-Peru](/consumidores/) says in Spanish how to cancel, how to ask for a refund
-and how to complain.
+Peru](/consumers/) says how to cancel, how to ask for a refund and how to
+complain.
 
 ## What you agree to
 
