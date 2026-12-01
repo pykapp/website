@@ -188,6 +188,19 @@ Pour livrer une photo aux bonnes personnes, nous détenons, en clair&#160;:
   pour compter combien de personnes nous servons dans chaque pays, parce que
   les lois de certains pays commencent à s'appliquer quand un service y a
   assez d'utilisateurs&#160;;
+- si une publicité vous a amené à l'application, laquelle, telle que la
+  boutique d'applications de votre téléphone l'indique. Sur un iPhone,
+  l'application demande un jeton à AdServices d'Apple, notre serveur envoie ce
+  jeton à Apple, et Apple répond si une publicité Apple Ads a mené à votre
+  téléchargement et, si c'est le cas, sa campagne, son groupe d'annonces, son
+  mot-clé et son pays, et si vous avez touché la publicité ou l'avez seulement
+  vue. Sur Android, l'application lit dans Google Play le lien depuis lequel
+  elle a été installée, et nous envoie la source et la campagne de ce lien et,
+  pour une publicité Google Ads, l'identifiant que Google donne à ce clic. Seul
+  le téléphone sur lequel vous avez créé votre compte l'envoie, pendant les huit
+  premiers jours du compte, et nous gardons la première réponse sans jamais la
+  mettre à jour. Elle ne dit rien de ce que vous faites dans
+  l'application&#160;;
 - la langue de votre application, français ou anglais, pour que les avis que
   nous envoyons à tout le monde par courriel soient dans votre langue. Votre
   téléphone l'envoie chaque fois que l'application s'ouvre, donc elle change
@@ -340,6 +353,12 @@ d'autre&#160;:
   nombre de comptes, sans nom, pseudo ni identifiant, et nous nous en servons
   pour décider combien dépenser en publicité pour faire connaître
   l'application. L'application elle-même n'affiche aucune publicité&#160;;
+- compter, pour chaque campagne publicitaire, combien de comptes elle a amenés
+  et combien d'entre eux s'abonnent, à partir de ce que les boutiques
+  d'applications ont dit de la publicité qui a amené chaque compte. Chacun de
+  ces chiffres est un nombre de comptes, sans nom, pseudo ni identifiant, et
+  nous nous en servons pour décider quelles publicités valent ce qu'elles
+  coûtent&#160;;
 - limiter le nombre de codes de connexion demandés et de mauvais mots de passe
   donnés, depuis une même adresse internet ou pour un même compte, et le nombre
   de fois qu'un compte peut chercher quelqu'un par son pseudo, son adresse de
@@ -675,6 +694,11 @@ envoie chaque texto pour nous et ne se sert du numéro que pour le livrer.
   payé et jusqu'à quand. À l'inscription, chacun répond aussi quand
   l'application lui demande si vous avez moins de 18 ans, comme le décrit *Les
   enfants* plus bas.
+- **Apple Ads**, sur un iPhone. Notre serveur envoie à Apple le jeton que
+  l'application a obtenu d'AdServices d'Apple sur votre téléphone, et Apple
+  répond si l'une de nos publicités Apple Ads a mené à votre téléchargement,
+  comme le dit *Ce que nous pouvons voir*. Le jeton ne désigne ni vous ni votre
+  téléphone, et Apple ne reçoit rien d'autre de nous.
 - **Notre boîte de courriel**, chez Proton, une société établie à Genève, en
   Suisse. Chaque courriel que vous nous envoyez y arrive&#160;: une question,
   une demande au sujet de vos renseignements, une demande de suppression d'un
@@ -753,6 +777,8 @@ page](/fr/supprimer-votre-compte/) explique comment demander sans elle&#160;:
 - la trace des avis que vous avez vus et reçus par courriel est supprimée,
   ainsi que les moments de vos invitations des dernières 24 heures et les noms
   des changements activés pour votre compte&#160;;
+- ce que la boutique d'applications a dit de la publicité qui vous a amené à
+  l'application est supprimé&#160;;
 - ce que nous détenons sur chacune de vos clés d'accès est supprimé. La clé
   d'accès reste dans votre gestionnaire de mots de passe, où elle n'ouvre plus
   rien.

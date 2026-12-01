@@ -153,6 +153,16 @@ To deliver a photo to the right people we hold, in the clear:
   it. It is written once and never updated. We use it only to count how many
   people we serve in each country, because some countries' laws start to apply
   once a service has enough users there;
+- if an ad brought you to the app, which one, as your phone's app store tells
+  it. On an iPhone, the app asks Apple's AdServices for a token, our server
+  sends the token to Apple, and Apple answers whether an Apple Ads ad led to
+  your download and, if one did, its campaign, ad group, keyword and country,
+  and whether you tapped the ad or only saw it. On Android, the app reads from
+  Google Play the link the app was installed from, and sends us that link's
+  source and campaign and, for a Google Ads ad, the identifier Google gives that
+  click. Only the phone you made your account on sends it, in the account's
+  first eight days, and we keep the first answer and never update it. It says
+  nothing about what you do in the app;
 - the language your app is set to, English or French, so that the notices we
   email everybody are in your language. Your phone sends it each time the app
   opens, so it changes when you change the app's language;
@@ -278,6 +288,11 @@ We use what we hold for these things and nothing else:
   of accounts, with no name, handle or identifier in it, and we use them to
   decide how much to spend on advertising the app. The app itself shows no
   advertising;
+- to count, for each ad campaign, how many accounts it brought in and how many
+  of those subscribe, from what the app stores said about which ad brought each
+  account. Each figure is a number of accounts, with no name, handle or
+  identifier in it, and we use them to decide which ads are worth what they
+  cost;
 - to limit how many sign-in codes can be asked for and how many wrong passwords
   given, from one internet address or for one account, and how often one
   account can look somebody up by their handle, email address or phone number,
@@ -559,6 +574,10 @@ the number only to deliver it.
   and tells us whether the subscription you bought for this account is paid up
   and until when. At signup, each also answers the app's question about
   whether you are under 18, as *Children* below describes.
+- **Apple Ads**, on an iPhone. Our server sends Apple the token the app got
+  from Apple's AdServices on your phone, and Apple answers whether one of our
+  Apple Ads ads led to your download, as *What we can see* says. The token
+  names neither you nor your phone, and Apple receives nothing else from us.
 - **Our mailbox**, at Proton, a company in Geneva, Switzerland. Every email you
   send us arrives there: a question, a request about your information, a
   request to delete an account or to take something down, and a reply to an
@@ -621,6 +640,7 @@ to ask without it:
 - the record of the notices you saw and were emailed is deleted, and so are the
   times of your invitations in the last 24 hours and the names of the changes
   switched on for your account;
+- what the app store said about which ad brought you to the app is deleted;
 - what we hold about each of your passkeys is deleted. The passkey stays in
   your password manager, where it no longer opens anything.
 
