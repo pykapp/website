@@ -8,7 +8,7 @@
   ic_launcher_background.xml f5136ac48fc6795a2419f86c1f51841088ccabb0bc353ec2d98266d4b77594b7
   ic_launcher_foreground.xml d1fc52a280807e05301c62a1b73ed2398d7cd68212866ce26b7690cf91abc15d
   colors.xml da4da7479da340a0d82642d9c1b57f72a82946a314e7b8603d0768a56775c8f5
-  Theme.kt 0834e19b1d3907978a391515789543ed8fccb7149329382beaef42a244aa7b1f
+  Theme.kt b3758e13ce9cec0c6b6bc86c5ae9b6cf8fad6ab436858b77838b39577d2131d7
   victor_mono_italic.ttf 44e41f0cae54e700410276a0501a3153254ee5aa843d6035f7fe057cf36964e8
 -->
 <defs><clipPath id="icon"><rect x="0" y="0" width="100" height="100" rx="22.37"/></clipPath></defs>
