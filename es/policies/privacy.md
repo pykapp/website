@@ -11,7 +11,7 @@ personas que usted conoce de verdad. Esta página dice qué guardamos sobre
 usted, qué no podemos ver y qué pasa cuando se va. Está escrita para leerse, no
 para hojearse, y es breve porque hay poco que decir.
 
-**Última actualización:** 30 de noviembre de 2026.
+**Última actualización:** 2 de diciembre de 2026.
 
 ## Quién es responsable y dónde se aplica
 
@@ -79,6 +79,12 @@ que obtenga una copia de nuestros servidores. Si pierde su frase de
 recuperación y todos los teléfonos que tienen su clave, sus fotos se pierden.
 No podemos recuperarlas, y es a propósito: no tenemos ninguna copia que
 podamos devolverle.
+
+Para que usted pueda buscar en sus publicaciones, su teléfono guarda su propia
+copia de las descripciones, los lugares y los comentarios de las publicaciones
+que puede ver en la aplicación. Esa copia está bloqueada con una clave que
+nunca sale del teléfono. Nunca la recibimos, y se elimina cuando usted cierra
+la sesión o elimina la aplicación.
 
 Cuando invita a alguien por correo, su teléfono también nos envía su nombre
 visible, para que el correo pueda decir que es de usted. Cuando lo invita a un

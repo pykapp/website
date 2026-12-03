@@ -8,7 +8,7 @@ know. This page says what we hold about you, what we cannot see, and what
 happens when you leave. It is written to be read, not skimmed; it is short
 because there is not much to say.
 
-**Last updated:** 30 November 2026.
+**Last updated:** 2 December 2026.
 
 ## Who is responsible, and where this applies
 
@@ -69,6 +69,11 @@ We store these as ciphertext. We cannot open them, and neither can anybody
 who obtains a copy of our servers. If you lose your recovery phrase and every
 phone that holds your key, your photos are gone. We cannot recover them, and
 this is deliberate: there is no copy that is ours to hand back.
+
+So that you can search your posts, your phone keeps its own copy of the
+captions, places and comments of the posts you can see in the app. That copy
+is locked with a key that never leaves the phone. We never receive it, and it
+is deleted when you sign out or delete the app.
 
 When you invite somebody by email, your phone also sends us your display
 name, so that the email can say it is from you. When you invite them into an
