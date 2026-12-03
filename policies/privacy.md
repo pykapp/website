@@ -251,9 +251,10 @@ To deliver a photo to the right people we hold, in the clear:
   that company directly;
 - the moment you confirmed you were 18 or older (never your date of birth);
 - counts of what your phone could and could not open, of whether it showed
-  each notification we sent it, and of whether Google answered its searches
-  for a place, added to a total the moment they arrive and not kept against
-  your account.
+  each notification we sent it, of whether Google answered its searches for
+  a place, and of whether its checks for changes to its search copy reached
+  us, added to a total the moment they arrive and not kept against your
+  account.
 
 This is the honest boundary of the claim. It is metadata, and metadata
 reveals who talks to whom. We keep it because the app cannot work without it,
@@ -526,9 +527,10 @@ Outside the app, only these receive anything about you:
   your content.
 - Your phone tells us how many photographs, captions, comments and album
   names it could or could not open since it last told us, how many of its
-  searches for a place Google answered or refused, and which version of the
-  app and of Android or iOS it runs. Never which ones, never what was
-  searched for, and never whose. This
+  searches for a place Google answered or refused, how many of its checks
+  for changes to its search copy reached us, and which version of the app
+  and of Android or iOS it runs. Never which ones, never what was searched
+  for, and never whose. This
   is how we find out that something is broken before you would think to
   write to us, and it is on for everybody because it carries nothing that
   could be turned off.

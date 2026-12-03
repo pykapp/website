@@ -309,9 +309,10 @@ Pour livrer une photo aux bonnes personnes, nous détenons, en clair&#160;:
 - le moment où vous avez confirmé avoir 18 ans ou plus (jamais votre date de
   naissance)&#160;;
 - des comptes de ce que votre téléphone a pu et n'a pas pu ouvrir, de s'il a
-  affiché chaque notification que nous lui avons envoyée, et de si Google a
-  répondu à ses recherches de lieu, ajoutés à un total dès leur arrivée et non
-  conservés à côté de votre compte.
+  affiché chaque notification que nous lui avons envoyée, de si Google a
+  répondu à ses recherches de lieu, et de si ses vérifications des changements
+  pour sa copie de recherche nous sont parvenues, ajoutés à un total dès leur
+  arrivée et non conservés à côté de votre compte.
 
 C'est la limite honnête de ce que nous affirmons. Ce sont des métadonnées, et
 les métadonnées révèlent qui parle à qui. Nous les gardons parce que
@@ -641,8 +642,9 @@ sujet&#160;:
 - Votre téléphone nous dit combien de photos, de légendes, de commentaires et
   de noms d'album il a pu ou n'a pas pu ouvrir depuis la dernière fois qu'il
   nous l'a dit, combien de ses recherches de lieu Google a acceptées ou
-  refusées, et quelle version de l'application et d'Android ou d'iOS il fait
-  tourner. Jamais lesquels, jamais ce qui a été cherché, et jamais ceux de
+  refusées, combien de ses vérifications des changements pour sa copie de
+  recherche nous sont parvenues, et quelle version de l'application et
+  d'Android ou d'iOS il fait tourner. Jamais lesquels, jamais ce qui a été cherché, et jamais ceux de
   qui. C'est ainsi que nous
   découvrons que quelque chose est cassé avant que vous pensiez à nous écrire,
   et c'est actif pour tout le monde parce que cela ne porte rien qui pourrait

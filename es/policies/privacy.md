@@ -283,8 +283,9 @@ Para hacer llegar una foto a las personas correctas guardamos, sin cifrar:
 - el momento en que confirmó que tenía 18 años o más (nunca su fecha de
   nacimiento);
 - recuentos de lo que su teléfono pudo y no pudo abrir, de si mostró cada
-  notificación que le enviamos y de si Google respondió a sus búsquedas de un
-  lugar, sumados a un total en cuanto llegan y no guardados asociados a su
+  notificación que le enviamos, de si Google respondió a sus búsquedas de un
+  lugar y de si sus comprobaciones de cambios para su copia de búsqueda nos
+  llegaron, sumados a un total en cuanto llegan y no guardados asociados a su
   cuenta.
 
 Hasta aquí llega lo que podemos prometer. Son metadatos, y los metadatos
@@ -595,7 +596,8 @@ Fuera de la aplicación, solo estos reciben algo sobre usted:
   su contenido.
 - Su teléfono nos dice cuántas fotografías, descripciones, comentarios y
   nombres de álbumes pudo o no pudo abrir desde la última vez que nos lo dijo,
-  cuántas de sus búsquedas de un lugar respondió o rechazó Google, y qué
+  cuántas de sus búsquedas de un lugar respondió o rechazó Google, cuántas de
+  sus comprobaciones de cambios para su copia de búsqueda nos llegaron, y qué
   versión de la aplicación y de Android o iOS tiene. Nunca cuáles, nunca qué se
   buscó y nunca de quién. Así nos enteramos de que algo no funciona antes de
   que a usted se le ocurra escribirnos, y está activado para todos porque no
